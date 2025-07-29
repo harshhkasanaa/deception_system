@@ -1,0 +1,126 @@
+
+============================================================
+🗂️ File: ssh_1748595909.pcap | Analyzed at: Fri May 30 06:10:09 2025
+============================================================
+[+] Analyzing: logs/ssh/ssh_1748595909.pcap
+Total packets: 33
+Packet size: min=68, max=1636, avg=231 bytes
+Capture duration: 4.42 seconds
+Start time: Fri May 30 05:05:21 2025
+End time: Fri May 30 05:05:25 2025
+
+--- Protocol Summary ---
+TCP: 14
+Raw: 19
+
+--- Top Source IPs ---
+172.17.0.1: 18 packets
+172.17.0.2: 15 packets
+
+--- Top Destination IPs ---
+172.17.0.2: 18 packets
+172.17.0.1: 15 packets
+
+--- Top Source Ports ---
+39266: 18 packets
+22: 15 packets
+
+--- Top Destination Ports ---
+22: 18 packets
+39266: 15 packets
+
+--- TCP Flags Summary ---
+SYN packets: 1
+ACK packets: 12
+RST packets: 0
+UDP packets: 0
+Malformed packets: 0
+
+--- Possible SSH Scanning IPs ---
+172.17.0.1
+
+
+
+============================================================
+🗂️ File: ssh_1748595909.pcap | Analyzed at: Fri May 30 06:10:23 2025
+============================================================
+[+] Analyzing: logs/ssh/ssh_1748595909.pcap
+Total packets: 33
+Packet size: min=68, max=1636, avg=231 bytes
+Capture duration: 4.42 seconds
+Start time: Fri May 30 05:05:21 2025
+End time: Fri May 30 05:05:25 2025
+
+--- Protocol Summary ---
+TCP: 14
+Raw: 19
+
+--- Top Source IPs ---
+172.17.0.1: 18 packets
+172.17.0.2: 15 packets
+
+--- Top Destination IPs ---
+172.17.0.2: 18 packets
+172.17.0.1: 15 packets
+
+--- Top Source Ports ---
+39266: 18 packets
+22: 15 packets
+
+--- Top Destination Ports ---
+22: 18 packets
+39266: 15 packets
+
+--- TCP Flags Summary ---
+SYN packets: 1
+ACK packets: 12
+RST packets: 0
+UDP packets: 0
+Malformed packets: 0
+
+--- Possible SSH Scanning IPs ---
+172.17.0.1
+
+
+
+============================================================
+🗂️ File: ssh_1748595909.pcap | Analyzed at: Fri May 30 06:55:07 2025
+============================================================
+[+] Analyzing: logs/ssh/ssh_1748595909.pcap
+Total packets: 33
+Packet size: min=68, max=1636, avg=231 bytes
+Capture duration: 4.42 seconds
+Start time: Fri May 30 05:05:21 2025
+End time: Fri May 30 05:05:25 2025
+
+--- Protocol Summary ---
+TCP: 14
+Raw: 19
+
+--- Top Source IPs ---
+172.17.0.1: 18 packets
+172.17.0.2: 15 packets
+
+--- Top Destination IPs ---
+172.17.0.2: 18 packets
+172.17.0.1: 15 packets
+
+--- Top Source Ports ---
+39266: 18 packets
+22: 15 packets
+
+--- Top Destination Ports ---
+22: 18 packets
+39266: 15 packets
+
+--- TCP Flags Summary ---
+SYN packets: 1
+ACK packets: 12
+RST packets: 0
+UDP packets: 0
+Malformed packets: 0
+
+--- Possible SSH Scanning IPs ---
+172.17.0.1
+
+
