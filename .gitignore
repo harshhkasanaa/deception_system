@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+
+# Logs
+logs/
+scripts/logs/
+
+# Generated files
+*.pcap
+results_summary.csv
+reports.txt
+processed_files.txt
+dataset.csv
+
+# System files
+.DS_Store
+Thumbs.db
