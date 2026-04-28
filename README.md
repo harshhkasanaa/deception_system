@@ -124,7 +124,7 @@ Optional but recommended:
 ## Step 1 — Clone Repository
 
 ```
-git clone https://github.com/YOUR_USERNAME/deception-system.git
+git clone https://github.com/harshhkasanaa/deception-system.git
 cd deception-system
 ```
 
@@ -135,6 +135,18 @@ cd deception-system
 ```
 pip install -r requirements.txt
 ```
+# If system gets Stuck
+
+```
+sudo apt install -y \
+python3-scapy \
+python3-psutil \
+python3-pandas \
+python3-numpy \
+python3-matplotlib
+
+```
+
 
 ---
 
