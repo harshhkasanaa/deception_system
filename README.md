@@ -135,7 +135,7 @@ cd deception-system
 ```
 pip install -r requirements.txt
 ```
-# If system gets Stuck
+# If system gets Stuck becuase of heavy dependencies, then Use:
 
 ```
 sudo apt install -y \
@@ -146,7 +146,6 @@ python3-numpy \
 python3-matplotlib
 
 ```
-
 
 ---
 
